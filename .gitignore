@@ -1,0 +1,48 @@
+# ===== Secrets and credentials (NEVER commit these) =====
+.env
+*.env
+!.env.example
+credentials*.json
+service-account*.json
+*-key.json
+*.pem
+
+# ===== Data (keep the repository light; explain in the README how to get the data) =====
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.csv
+*.parquet
+*.xlsx
+# To publish a small sample on purpose, add an exception, e.g.:
+# !data/sample/orders_sample.csv
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Logs and outputs =====
+logs/
+*.log
+output/
+
+# ===== Airflow (local) =====
+airflow.db
+airflow-webserver.pid
+airflow/logs/
+
+# ===== Editors and OS =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

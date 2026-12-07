@@ -1,0 +1,14 @@
+# Base dependencies for every project.
+# Pin the versions (==) so the project runs the same way on any computer.
+# Tip: after installing what you need, run `pip freeze` and keep only the main libraries here.
+
+pandas==2.2.3
+python-dotenv==1.0.1
+requests==2.32.3
+
+# --- Add per project (uncomment what you use) ---
+# google-cloud-bigquery==3.27.0   # pipeline (BigQuery)
+# openpyxl==3.1.5                 # robot: Excel report
+# statsmodels==0.14.4             # forecast
+# matplotlib==3.9.2               # charts
+# pytest==8.3.3                   # tests
